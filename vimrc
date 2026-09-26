@@ -7,9 +7,9 @@ set expandtab           " Пробелы вместо табуляции
 set autoindent          " Автоотступы
 set smartindent         " Умные отступы
 
-" Подсветка лишних пробелов
-highlight ExtraWhitespace ctermbg=red guibg=red
-match ExtraWhitespace /\s\+$/
+" Подсветка лишних пробелов (Чтобы включить нужно убрать ковычки)
+" highlight ExtraWhitespace ctermbg=red guibg=red
+" match ExtraWhitespace /\s\+$/
 
 " Автодополнение (встроенное, без плагинов)
 set wildmenu
@@ -29,7 +29,7 @@ let g:netrw_banner = 0        " убрать баннер
 let g:netrw_liststyle = 3     " древовидный вид
 let g:netrw_browse_split = 4  " открывать файлы в предыдущем окне
 let g:netrw_altv = 0          " 0 = открывать вертикальные сплиты слева, 1 = открывать вертикальные сплиты справа
-let g:netrw_winsize = 25      " ширина файлового менеджера (25%)
+let g:netrw_winsize = 15      " ширина файлового менеджера (15%)
 let g:netrw_localrmdir='rm -r' " рекурсивное удаление
 
 " Автоматически открывать netrw при запуске vim .
