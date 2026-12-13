@@ -1,3 +1,5 @@
+colorscheme industry
+
 " Базовые настройки для Python
 syntax on
 set number              " Показывать номера строк
